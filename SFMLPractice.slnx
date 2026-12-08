@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SFMLPractice.vcxproj" Id="9ab375a6-1fe1-414b-b8f3-d09798029473" />
+</Solution>
