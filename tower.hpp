@@ -1,12 +1,7 @@
 #ifndef TOWER_HPP
 #define TOWER_HPP
+#include "SFML/System/Vector2.hpp"
 
-struct position
-{
-    int x;
-    int y;
-    int rot;
-};
 
 class Tower
 {
@@ -17,7 +12,8 @@ class Tower
     int fireRate;      // shots per second
     int radius;        // range in pixels
     int level;
-    position pos;
+    sf::Vector2f pos;
+    double rotation;    // angle in degrees
     float cooldown;    // seconds until the tower can shoot again
     int targets;
 
@@ -39,7 +35,7 @@ class Tower
     int getFireRate() const;
     int getRadius() const;
     int getLevel() const;
-    position getPos() const;
+    sf::Vector2f getPos() const;
 };
 
 #endif

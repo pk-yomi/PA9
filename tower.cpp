@@ -9,7 +9,9 @@ Tower::Tower(int x, int y)
     fireRate = 1;
     radius = 150;
     level = 1;
-    pos = {x, y, 0};
+    pos.x = x;
+    pos.y = y;
+    rotation = 0;
     cooldown = 0.f;
 }
 
@@ -48,4 +50,4 @@ int Tower::getDamage() const { return damage; }
 int Tower::getFireRate() const { return fireRate; }
 int Tower::getRadius() const { return radius; }
 int Tower::getLevel() const { return level; }
-position Tower::getPos() const { return pos; }
+sf::Vector2f Tower::getPos() const { return pos; }
