@@ -71,6 +71,4 @@ Testing/
 c_cpp_properties.json
 
 #vs community files
-*.slnx
-*.vcxproj
 *.vcxproj.filters
