@@ -6,7 +6,7 @@ private:
 	float mDamageMultI;
 
 public:
-	Zombie3(int health = 20, int speed = 2, double damage = 3, int numOfXP = 15)
+	Zombie3(int health = 20, float speed, double damage = 3, int numOfXP = 15)
 		: Entity(health, speed, damage, numOfXP), mDamageMultiplier(1.5), mDamageMultI(1.2){
 	}
 

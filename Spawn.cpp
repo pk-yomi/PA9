@@ -197,5 +197,31 @@ void Spawn::updateTileHighlight(Vector2f mousePos, bool dragging, TowerType type
 				window.draw(invalid);
 			}
 		}
+		
+
+	}
+}
+
+vector<Vector2i> Spawn::buildSpawnPoint() const
+{
+	vector<Vector2i> waypoints;
+	Vector2i current{ -1,-1 };
+
+	for (int r = 0; r < rows; r++) {
+		for (int c = 0; c < cols; c++) {
+			if (grid[r][c] == TileType::Spawn) {
+				current{ c,r }; // x = cols , y = rows
+				break;
+			}
+		}
+	}
+	if (current.x == -1) {
+		return waypoints;
+	}
+
+	while (true) {
+		waypoints.push_back(current);
+		visited[current.y][current.x] = true;
+
 	}
 }

@@ -3,12 +3,15 @@
 class Bullet
 {
     protected:
+
     double speed;
     int damage;
     bool hasCollided;
     double rotation;
     sf::Vector2f mPos;
+
     public:
+
     Bullet(int x, int y, int dmg, double spd, double rot)
     {
         speed = spd;

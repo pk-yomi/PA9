@@ -63,5 +63,7 @@ public:
 
 	// Misc
 	void updateTileHighlight(Vector2f mousePos, bool dragging, TowerType type); // While dragging tower for placement, highlights valid/invalid spots
+
+	vector<Vector2i> buildSpawnPoint() const; // Find Spawn point indicated 'S' 
 };
 
