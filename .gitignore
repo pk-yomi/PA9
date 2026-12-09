@@ -69,6 +69,7 @@ Testing/
 
 #vscode properties file
 c_cpp_properties.json
+tasks.json
 
 #vs community files
 *.slnx
