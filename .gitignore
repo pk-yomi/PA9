@@ -72,3 +72,11 @@ c_cpp_properties.json
 
 #vs community files
 *.vcxproj.filters
+
+.vs/
+x64/
+Debug/
+Release/
+out/
+build/
+*.user
